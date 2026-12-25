@@ -1,0 +1,20 @@
+id = "miguel.ai-usage"
+name = "AI Usage"
+version = "0.2.0"
+min_herdr_version = "0.9.0"
+description = "AI subscription limits (5h / weekly) per claude-swap account (+ agy) in a Herdr popup"
+platforms = ["linux", "macos"]
+
+[[panes]]
+id = "usage"
+title = "Uso de IA"
+placement = "popup"
+width = 104
+height = 28
+command = ["python3", "usage.py"]
+
+[[actions]]
+id = "open"
+title = "Open AI usage"
+contexts = ["workspace"]
+command = ["herdr", "plugin", "pane", "open", "--plugin", "miguel.ai-usage", "--entrypoint", "usage"]

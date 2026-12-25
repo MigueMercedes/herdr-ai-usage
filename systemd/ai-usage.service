@@ -1,0 +1,6 @@
+[Unit]
+Description=AI usage cache for Herdr (claude-swap + agy)
+
+[Service]
+Type=oneshot
+ExecStart=/usr/bin/python3 %h/projects/herdr-ai-usage/usage.py --collect
